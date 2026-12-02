@@ -84,14 +84,10 @@ def quality_report(agent_name, ticket_type, tickets, priority_level, agent_quart
     multiplier = get_multiplier(level)
     bonus = calculate_performance_bonus(tickets_value, tickets, multiplier)
     training = needs_additional_training(service_weeks, tickets, efficiency)
-
     if training:
         training_text = "Yes"
-        recommendation = "Additional training is recommended."
     else:
         training_text = "No"
-        recommendation = "Keep up the good work."
-
     print()
     print("=" * 50)
     print(f"Quality Report for: {agent_name}")
